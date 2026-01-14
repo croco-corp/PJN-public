@@ -2,6 +2,8 @@
 
 A data processing pipeline for Polish Sign Language (PJM - Polski Język Migowy) video transcriptions. Validates, corrects, and segments PJM videos with their transcriptions to build datasets for machine learning.
 
+**My parts: Matcher of length to transcription, fixing transcriptions, and some tests, the rest is Rostek's work.
+**
 ## Features
 
 - Multi-stage text validation (Regex + Hunspell Polish dictionary)
